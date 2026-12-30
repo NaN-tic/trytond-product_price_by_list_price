@@ -53,3 +53,7 @@ msgstr "Cancelar"
 msgctxt "wizard_button:product.price.by_price_list,start,open:"
 msgid "Get prices"
 msgstr "Precios"
+
+msgctxt "model:product.price.by.list_price.start,string:"
+msgid "Product Price By List Price Start"
+msgstr "Precio del producto por tarifa"
